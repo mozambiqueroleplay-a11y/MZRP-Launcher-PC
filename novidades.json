@@ -2,8 +2,8 @@
   "discord": "https://discord.gg/ekcgrnUs4",
   "novidades": [
     {
-      "badge": "NOVIDADE",
-      "tag": "DESTAQUE • MOZAMBIQUE ROLEPLAY",
+      "badge": "NOVA TEMPORADA",
+      "tag": "DESTAQUE • MZRP",
       "titulo": "THE DEFINITIVE SEASON",
       "resumo": "Clique para ver todos os detalhes da temporada.",
       "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade.png",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "badge": "FINANÇAS",
+      "badge": "SISTEMA DE BANCO",
       "tag": "SISTEMAS • MOZAMBIQUE BANK",
       "titulo": "MOZAMBIQUE BANK",
       "resumo": "Gerencie sua conta, saldo e movimentações da cidade.",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "badge": "VEÍCULOS",
+      "badge": "VEICULOS MZRP",
       "tag": "SISTEMAS • GARAGENS",
       "titulo": "GARAGENS",
       "resumo": "Guarde e organize seus veículos com praticidade.",
