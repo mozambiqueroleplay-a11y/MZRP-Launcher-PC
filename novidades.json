@@ -1,0 +1,71 @@
+{
+  "discord": "https://discord.gg/ekcgrnUs4",
+  "novidades": [
+    {
+      "badge": "NOVIDADE",
+      "tag": "DESTAQUE • MOZAMBIQUE ROLEPLAY",
+      "titulo": "THE DEFINITIVE SEASON",
+      "resumo": "Clique para ver todos os detalhes da temporada.",
+      "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade.png",
+      "paragrafos": [
+        "Bem-vindo à THE DEFINITIVE SEASON do Mozambique Roleplay. Esta fase marca a evolução completa da experiência dentro do servidor, reunindo sistemas refinados, economia ativa, atuação de corporações e melhorias contínuas.",
+        "Prepare seu personagem, mantenha sua postura no roleplay e acompanhe as novidades oficiais do Mozambique Roleplay."
+      ]
+    },
+    {
+      "badge": "FINANÇAS",
+      "tag": "SISTEMAS • MOZAMBIQUE BANK",
+      "titulo": "MOZAMBIQUE BANK",
+      "resumo": "Gerencie sua conta, saldo e movimentações da cidade.",
+      "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade1.png",
+      "paragrafos": [
+        "O MOZAMBIQUE BANK traz mais organização e controle para o seu dinheiro dentro do roleplay, com operações práticas e acompanhamento da sua conta.",
+        "Visite o banco para movimentar seus valores com segurança e acompanhar as atualizações financeiras do servidor."
+      ]
+    },
+    {
+      "badge": "VEÍCULOS",
+      "tag": "SISTEMAS • GARAGENS",
+      "titulo": "GARAGENS",
+      "resumo": "Guarde e organize seus veículos com praticidade.",
+      "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade2.png",
+      "paragrafos": [
+        "O sistema de GARAGENS permite armazenar, gerenciar e acessar seus veículos de forma rápida e estruturada no dia a dia da cidade.",
+        "Mantenha sua frota sempre organizada e pronta para o roleplay."
+      ]
+    },
+    {
+      "badge": "ESTILO",
+      "tag": "CUSTOMIZAÇÃO • TUNAGEM",
+      "titulo": "TUNAGEM",
+      "resumo": "Personalize o visual e o estilo do seu veículo.",
+      "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade3.png",
+      "paragrafos": [
+        "Com a TUNAGEM, você pode deixar seu carro com a identidade do seu personagem, destacando seu estilo nas ruas do Mozambique Roleplay.",
+        "Confira as opções disponíveis e dê um visual único para a sua máquina."
+      ]
+    },
+    {
+      "badge": "OFICINA",
+      "tag": "MANUTENÇÃO • MECANICA DE REPARO",
+      "titulo": "MECANICA DE REPARO",
+      "resumo": "Reparos, manutenção e suporte para veículos na cidade.",
+      "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade4.png",
+      "paragrafos": [
+        "A MECANICA DE REPARO garante que os veículos danificados durante percursos, operações ou acidentes voltem a rodar em boas condições.",
+        "Conte com os serviços mecânicos para manter seu veículo sempre pronto."
+      ]
+    },
+    {
+      "badge": "MOBILE",
+      "tag": "COMUNICAÇÃO • CELULAR - MZPHONE",
+      "titulo": "CELULAR - MZPHONE",
+      "resumo": "Seu smartphone dentro do jogo com recursos do dia a dia.",
+      "imagem": "https://github.com/mozambiqueroleplay-a11y/MZRP-Launcher-PC/novidade5.png",
+      "paragrafos": [
+        "O CELULAR - MZPHONE reúne funções essenciais na palma da mão para facilitar a comunicação e a rotina do seu personagem no servidor.",
+        "Explore os recursos do MZPHONE e fique sempre conectado."
+      ]
+    }
+  ]
+}
